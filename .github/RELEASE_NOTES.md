@@ -6,13 +6,13 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| `连点器.exe` | 主程序，单文件约 12 MB，Windows 10 / 11 x64，**无需安装 Python** |
+| `AutoClicker.exe` | 主程序，单文件约 12 MB，Windows 10 / 11 x64，**无需安装 Python** |
 | `SHA256SUMS.txt` | exe 的 SHA-256 校验值 |
 
 校验方式（PowerShell）：
 
 ```powershell
-certutil -hashfile .\连点器.exe SHA256
+certutil -hashfile .\AutoClicker.exe SHA256
 ```
 
 若目标程序以管理员权限运行，请右键 exe → **以管理员身份运行**。
@@ -28,7 +28,7 @@ certutil -hashfile .\连点器.exe SHA256
 
 ## 快速开始
 
-1. 双击 `连点器.exe`
+1. 双击 `AutoClicker.exe`（与源码构建产出的 `dist/连点器.exe` 为同一程序）
 2. 设置间隔与次数，选择点击位置
 3. 把鼠标移到目标，`Ctrl+F2` 开始；再按一次或按 `Ctrl+F3` 停止
 
