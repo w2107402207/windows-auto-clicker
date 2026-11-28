@@ -54,14 +54,14 @@
 
 ## 下载与运行
 
-1. 前往 [Releases](https://github.com/w2107402207/windows-auto-clicker/releases/latest) 下载 `连点器.exe`（约 12 MB，Windows 10/11，x64）。
+1. 前往 [Releases](https://github.com/w2107402207/windows-auto-clicker/releases/latest) 下载 `AutoClicker.exe`（约 12 MB，Windows 10/11，x64；与源码构建产出的 `dist/连点器.exe` 是同一个程序，Release 附件使用 ASCII 文件名以便命令行校验）。
 2. 双击即可运行，**无需安装**。建议同时下载 `SHA256SUMS.txt` 校验完整性：
 
    ```powershell
-   certutil -hashfile .\连点器.exe SHA256
+   certutil -hashfile .\AutoClicker.exe SHA256
    ```
 
-3. 若目标程序以管理员权限运行，请右键 `连点器.exe` → **以管理员身份运行**，否则 Windows 的 UIPI 机制会拦截点击注入。
+3. 若目标程序以管理员权限运行，请右键 `AutoClicker.exe` → **以管理员身份运行**，否则 Windows 的 UIPI 机制会拦截点击注入。
 
 > 首次运行时部分安全软件可能对 PyInstaller 打包的 exe 误报，可对照源码自行构建（见[从源码运行与构建](#从源码运行与构建)）。
 
