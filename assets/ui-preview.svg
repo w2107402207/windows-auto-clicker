@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 690" width="520" height="690" role="img" aria-labelledby="t d">
+  <title id="t">Windows 连点器主界面示意图</title>
+  <desc id="d">包含点击位置、点击参数、全局热键、运行状态四个配置分组以及开始和停止按钮</desc>
+  <rect width="520" height="690" fill="#F2F4F7"/>
+  <g font-family="Microsoft YaHei, Segoe UI, Arial, sans-serif">
+    <rect x="8" y="8" width="504" height="674" rx="8" fill="#FFFFFF" stroke="#D0D5DD" stroke-width="1.2"/>
+    <path d="M8 42 H512" stroke="#E4E7EC"/>
+    <circle cx="26" cy="25" r="6" fill="#2E7CF6"/>
+    <circle cx="26" cy="25" r="2.6" fill="#FFFFFF"/>
+    <circle cx="26" cy="25" r="1.2" fill="#FF4D4F"/>
+    <text x="40" y="29" font-size="11.5" fill="#344054">连点器 · AutoClicker v1.0</text>
+    <path d="M466 25 h10" stroke="#667085" stroke-width="1.2"/>
+    <path d="M488 20 l10 10 M498 20 l-10 10" stroke="#667085" stroke-width="1.2"/>
+
+    <text x="24" y="72" font-size="17" font-weight="bold" fill="#101828">Windows 连点器</text>
+    <text x="164" y="71" font-size="10.5" fill="#667085">全局热键 · 精准点击</text>
+
+    <!-- 点击位置 -->
+    <rect x="20" y="86" width="480" height="112" rx="6" fill="#FCFCFD" stroke="#E4E7EC"/>
+    <rect x="30" y="78" width="76" height="16" fill="#FFFFFF"/>
+    <text x="34" y="91" font-size="11" fill="#344054">点击位置</text>
+    <circle cx="38" cy="115" r="6.5" fill="#FFFFFF" stroke="#1570EF" stroke-width="1.5"/>
+    <circle cx="38" cy="115" r="3.2" fill="#1570EF"/>
+    <text x="52" y="119" font-size="11.5" fill="#344054">锁定启动瞬间的光标位置（推荐）</text>
+    <circle cx="38" cy="143" r="6.5" fill="#FFFFFF" stroke="#98A2B3" stroke-width="1.3"/>
+    <text x="52" y="147" font-size="11.5" fill="#344054">跟随光标：每次点击时读取实时位置</text>
+    <circle cx="38" cy="171" r="6.5" fill="#FFFFFF" stroke="#98A2B3" stroke-width="1.3"/>
+    <text x="52" y="175" font-size="11.5" fill="#344054">自定义坐标</text>
+    <text x="132" y="175" font-size="11.5" fill="#344054">X</text>
+    <rect x="148" y="161" width="64" height="20" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="180" y="175" font-size="11" text-anchor="middle" fill="#344054">0</text>
+    <text x="222" y="175" font-size="11.5" fill="#344054">Y</text>
+    <rect x="238" y="161" width="64" height="20" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="270" y="175" font-size="11" text-anchor="middle" fill="#344054">0</text>
+    <rect x="370" y="161" width="114" height="20" rx="3" fill="#F9FAFB" stroke="#D0D5DD"/>
+    <text x="427" y="175" font-size="10.5" text-anchor="middle" fill="#344054">拾取坐标 (3秒)</text>
+
+    <!-- 点击参数 -->
+    <rect x="20" y="208" width="480" height="164" rx="6" fill="#FCFCFD" stroke="#E4E7EC"/>
+    <rect x="30" y="200" width="76" height="16" fill="#FFFFFF"/>
+    <text x="34" y="213" font-size="11" fill="#344054">点击参数</text>
+    <text x="36" y="242" font-size="11.5" fill="#344054">鼠标按键</text>
+    <rect x="102" y="228" width="78" height="21" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="112" y="243" font-size="11" fill="#344054">左键</text>
+    <path d="M168 237 l4 5 l4 -5 z" fill="#667085"/>
+    <text x="192" y="242" font-size="11.5" fill="#344054">点击方式</text>
+    <rect x="256" y="228" width="78" height="21" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="266" y="243" font-size="11" fill="#344054">单击</text>
+    <path d="M322 237 l4 5 l4 -5 z" fill="#667085"/>
+    <text x="36" y="270" font-size="11.5" fill="#344054">点击间隔</text>
+    <rect x="102" y="256" width="78" height="21" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="141" y="271" font-size="11" text-anchor="middle" fill="#344054">100</text>
+    <rect x="186" y="256" width="62" height="21" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="196" y="271" font-size="11" fill="#344054">毫秒</text>
+    <path d="M236 265 l4 5 l4 -5 z" fill="#667085"/>
+    <text x="256" y="270" font-size="10.5" fill="#98A2B3">最小 1 毫秒</text>
+    <circle cx="42" cy="298" r="6.5" fill="#FFFFFF" stroke="#98A2B3" stroke-width="1.3"/>
+    <text x="56" y="302" font-size="11.5" fill="#344054">点击次数</text>
+    <rect x="122" y="284" width="78" height="21" rx="3" fill="#F2F4F7" stroke="#D0D5DD"/>
+    <text x="161" y="299" font-size="11" text-anchor="middle" fill="#98A2B3">100</text>
+    <circle cx="222" cy="298" r="6.5" fill="#FFFFFF" stroke="#1570EF" stroke-width="1.5"/>
+    <circle cx="222" cy="298" r="3.2" fill="#1570EF"/>
+    <text x="236" y="302" font-size="11.5" fill="#344054">无限循环（按停止热键结束）</text>
+    <text x="36" y="330" font-size="11.5" fill="#344054">启动延时</text>
+    <rect x="102" y="316" width="78" height="21" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="141" y="331" font-size="11" text-anchor="middle" fill="#344054">0</text>
+    <text x="188" y="330" font-size="10.5" fill="#98A2B3">秒（留时间切换到目标窗口）</text>
+    <rect x="36" y="344" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#98A2B3"/>
+    <text x="54" y="354" font-size="11.5" fill="#344054">开始时最小化窗口</text>
+    <rect x="200" y="344" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#98A2B3"/>
+    <text x="218" y="354" font-size="11.5" fill="#344054">窗口置顶</text>
+
+    <!-- 全局热键 -->
+    <rect x="20" y="382" width="480" height="104" rx="6" fill="#FCFCFD" stroke="#E4E7EC"/>
+    <rect x="30" y="374" width="240" height="16" fill="#FFFFFF"/>
+    <text x="34" y="387" font-size="11" fill="#344054">全局热键（窗口失焦时同样有效）</text>
+    <text x="36" y="412" font-size="11.5" fill="#344054">启动 / 切换</text>
+    <rect x="116" y="400" width="12" height="12" rx="2" fill="#1570EF"/>
+    <path d="M119 406 l2.5 2.5 l4.5 -5" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="132" y="411" font-size="11" fill="#344054">Ctrl</text>
+    <rect x="164" y="400" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#98A2B3"/>
+    <text x="180" y="411" font-size="11" fill="#344054">Alt</text>
+    <rect x="208" y="400" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#98A2B3"/>
+    <text x="224" y="411" font-size="11" fill="#344054">Shift</text>
+    <rect x="262" y="400" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#98A2B3"/>
+    <text x="278" y="411" font-size="11" fill="#344054">Win</text>
+    <text x="310" y="411" font-size="11" fill="#667085">+</text>
+    <rect x="326" y="399" width="76" height="21" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="336" y="414" font-size="11" fill="#344054">F2</text>
+    <path d="M390 407 l4 5 l4 -5 z" fill="#667085"/>
+    <rect x="410" y="399" width="74" height="21" rx="3" fill="#F9FAFB" stroke="#D0D5DD"/>
+    <text x="447" y="414" font-size="10.5" text-anchor="middle" fill="#344054">应用热键</text>
+    <text x="36" y="440" font-size="11.5" fill="#344054">停止</text>
+    <rect x="116" y="428" width="12" height="12" rx="2" fill="#1570EF"/>
+    <path d="M119 434 l2.5 2.5 l4.5 -5" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="132" y="439" font-size="11" fill="#344054">Ctrl</text>
+    <rect x="164" y="428" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#98A2B3"/>
+    <text x="180" y="439" font-size="11" fill="#344054">Alt</text>
+    <rect x="208" y="428" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#98A2B3"/>
+    <text x="224" y="439" font-size="11" fill="#344054">Shift</text>
+    <rect x="262" y="428" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#98A2B3"/>
+    <text x="278" y="439" font-size="11" fill="#344054">Win</text>
+    <text x="310" y="439" font-size="11" fill="#667085">+</text>
+    <rect x="326" y="427" width="76" height="21" rx="3" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <text x="336" y="442" font-size="11" fill="#344054">F3</text>
+    <path d="M390 435 l4 5 l4 -5 z" fill="#667085"/>
+    <text x="36" y="468" font-size="10.5" fill="#98A2B3">热键状态：已生效：Ctrl + F2 启动/切换 · Ctrl + F3 停止</text>
+
+    <!-- 运行状态 -->
+    <rect x="20" y="496" width="480" height="94" rx="6" fill="#FCFCFD" stroke="#E4E7EC"/>
+    <rect x="30" y="488" width="76" height="16" fill="#FFFFFF"/>
+    <text x="34" y="501" font-size="11" fill="#344054">运行状态</text>
+    <circle cx="42" cy="522" r="4" fill="#98A2B3"/>
+    <text x="54" y="526" font-size="12" font-weight="bold" fill="#98A2B3">已停止</text>
+    <text x="168" y="526" font-size="11.5" fill="#344054">已点击 0 次</text>
+    <text x="440" y="526" font-size="11" text-anchor="end" fill="#344054">目标：—</text>
+    <rect x="36" y="544" width="448" height="10" rx="5" fill="#EAECF0"/>
+    <rect x="36" y="566" width="448" height="1" fill="#F2F4F7"/>
+
+    <!-- 操作按钮 -->
+    <rect x="24" y="600" width="228" height="28" rx="4" fill="#F9FAFB" stroke="#D0D5DD"/>
+    <path d="M126 608 l0 12 l9 -6 z" fill="#344054"/>
+    <text x="138" y="619" font-size="11.5" fill="#344054">开始点击</text>
+    <rect x="268" y="600" width="228" height="28" rx="4" fill="#F9FAFB" stroke="#D0D5DD"/>
+    <rect x="370" y="611" width="8" height="8" rx="1" fill="#344054"/>
+    <text x="386" y="619" font-size="11.5" fill="#344054">停止</text>
+    <text x="24" y="656" font-size="10" fill="#667085">提示：运行中再按一次「启动」热键即可停止；点击间隔过短会占用较多 CPU。</text>
+  </g>
+</svg>

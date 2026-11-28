@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.log
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+version_info.txt
+
+# 由 build_exe.py 现场生成 / 本地预览产物（二进制，不入库）
+icon.ico
+preview.png
+_preview_*.png
+
+# 本地临时脚本与凭据（切勿入库）
+_smoke.py
+_e2e.py
+_mcp_client.py
+_github_upload.py
+_github_pat.txt
+settings.json
+
+# WorkBuddy 工作区数据
+.workbuddy/
+
+# 操作系统
+Thumbs.db
+.DS_Store
+desktop.ini

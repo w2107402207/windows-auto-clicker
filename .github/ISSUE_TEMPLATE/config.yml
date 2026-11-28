@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📖 使用说明与常见问题"
+    url: https://github.com/w2107402207/windows-auto-clicker#常见问题
+    about: 下载、参数、热键、点击偏移等常见疑问请先查阅 README。
+  - name: "🏗 代码架构与实现详情"
+    url: https://github.com/w2107402207/windows-auto-clicker/blob/main/docs/ARCHITECTURE.md
+    about: 想了解 Win32 API、线程模型或状态机，请先阅读架构文档。
+  - name: "📦 下载最新版"
+    url: https://github.com/w2107402207/windows-auto-clicker/releases/latest
+    about: 获取 exe 与 SHA-256 校验文件。
